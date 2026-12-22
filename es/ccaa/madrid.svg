@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 188" width="248" height="188" role="img" aria-label="Bandera de Madrid">
+  <defs>
+    <clipPath id="panel-izq">
+      <polygon points="0,0 150,0 124,160 0,160" />
+    </clipPath>
+    <clipPath id="panel-der">
+      <polygon points="134,28 248,28 222,188 108,188" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#panel-der)">
+    <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMTEwMCIgaGVpZ2h0PSI3MDAiIHZpZXdCb3g9IjAgMCA4OCA1NiIgZmlsbD0iI2ZmZiI+DQo8cGF0aCBkPSJNMCAwSDg4VjU2SDB6IiBmaWxsPSIjYzYwYjFlIi8+DQo8ZyBpZD0icyIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAgMjMpIiBmaWxsPSIjZmZmIj4NCjxnIGlkPSJjIj4NCjxwYXRoIGlkPSJ0IiBkPSJNMC03VjBIMy41eiIgdHJhbnNmb3JtPSJyb3RhdGUoMTggMC03KSIvPg0KPHVzZSB4bGluazpocmVmPSIjdCIgdHJhbnNmb3JtPSJzY2FsZSgtMSAxKSIvPg0KPC9nPg0KPGcgaWQ9ImQiPg0KPHVzZSB4bGluazpocmVmPSIjYyIgdHJhbnNmb3JtPSJyb3RhdGUoNzIpIi8+DQo8dXNlIHhsaW5rOmhyZWY9IiNjIiB0cmFuc2Zvcm09InJvdGF0ZSgyMTYpIi8+DQo8L2c+DQo8dXNlIHhsaW5rOmhyZWY9IiNkIiB0cmFuc2Zvcm09InJvdGF0ZSg3MikiLz4NCjwvZz4NCjxnIGlkPSJzMyI+DQo8dXNlIHg9IjE2IiB4bGluazpocmVmPSIjcyIvPg0KPHVzZSB4PSIzMiIgeGxpbms6aHJlZj0iI3MiLz4NCjx1c2UgeD0iNDgiIHhsaW5rOmhyZWY9IiNzIi8+DQo8L2c+DQo8dXNlIHg9Ii04IiB5PSIxMS4zMzY4ODEiIHhsaW5rOmhyZWY9IiNzMyIvPg0KPC9zdmc+" x="8" y="28" width="240" height="160" preserveAspectRatio="none" />
+    <polygon points="134,28 157,28 131,188 108,188" fill="#000" fill-opacity="0.16" />
+    <polygon points="134,28 145.5,28 119.5,188 108,188" fill="#000" fill-opacity="0.10" />
+  </g>
+  <g clip-path="url(#panel-izq)">
+    <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMTEwMCIgaGVpZ2h0PSI3MDAiIHZpZXdCb3g9IjAgMCA4OCA1NiIgZmlsbD0iI2ZmZiI+DQo8cGF0aCBkPSJNMCAwSDg4VjU2SDB6IiBmaWxsPSIjYzYwYjFlIi8+DQo8ZyBpZD0icyIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAgMjMpIiBmaWxsPSIjZmZmIj4NCjxnIGlkPSJjIj4NCjxwYXRoIGlkPSJ0IiBkPSJNMC03VjBIMy41eiIgdHJhbnNmb3JtPSJyb3RhdGUoMTggMC03KSIvPg0KPHVzZSB4bGluazpocmVmPSIjdCIgdHJhbnNmb3JtPSJzY2FsZSgtMSAxKSIvPg0KPC9nPg0KPGcgaWQ9ImQiPg0KPHVzZSB4bGluazpocmVmPSIjYyIgdHJhbnNmb3JtPSJyb3RhdGUoNzIpIi8+DQo8dXNlIHhsaW5rOmhyZWY9IiNjIiB0cmFuc2Zvcm09InJvdGF0ZSgyMTYpIi8+DQo8L2c+DQo8dXNlIHhsaW5rOmhyZWY9IiNkIiB0cmFuc2Zvcm09InJvdGF0ZSg3MikiLz4NCjwvZz4NCjxnIGlkPSJzMyI+DQo8dXNlIHg9IjE2IiB4bGluazpocmVmPSIjcyIvPg0KPHVzZSB4PSIzMiIgeGxpbms6aHJlZj0iI3MiLz4NCjx1c2UgeD0iNDgiIHhsaW5rOmhyZWY9IiNzIi8+DQo8L2c+DQo8dXNlIHg9Ii04IiB5PSIxMS4zMzY4ODEiIHhsaW5rOmhyZWY9IiNzMyIvPg0KPC9zdmc+" x="0" y="0" width="240" height="160" preserveAspectRatio="none" />
+  </g>
+</svg>
